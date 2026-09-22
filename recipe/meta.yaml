@@ -11,7 +11,7 @@ source:
   sha256: 0890b07541d4aea0ade35769084b903a68e2ca9a803f85c225b82dc7454f123e
 
 build:
-  number: 0
+  number: 1
   skip: true  # [win or py<30]
   # triqs only uses Boost::headers (header-only); libboost-devel is needed in
   # host so find_package(Boost) resolves via BoostConfig.cmake under CMP0167,
