@@ -34,13 +34,6 @@ Current build status
         <table>
           <thead><tr><th>Variant</th><th>Status</th></tr></thead>
           <tbody><tr>
-              <td>osx_64_hdf51.14.6mpimpichpython3.10.____cpython</td>
-              <td>
-                <a href="https://dev.azure.com/conda-forge/feedstock-builds/_build/latest?definitionId=8100&branchName=main">
-                  <img src="https://dev.azure.com/conda-forge/feedstock-builds/_apis/build/status/triqs-feedstock?branchName=main&jobName=osx&configuration=osx%20osx_64_hdf51.14.6mpimpichpython3.10.____cpython" alt="variant">
-                </a>
-              </td>
-            </tr><tr>
               <td>osx_64_hdf51.14.6mpimpichpython3.11.____cpython</td>
               <td>
                 <a href="https://dev.azure.com/conda-forge/feedstock-builds/_build/latest?definitionId=8100&branchName=main">
@@ -69,10 +62,10 @@ Current build status
                 </a>
               </td>
             </tr><tr>
-              <td>osx_64_hdf51.14.6mpiopenmpipython3.10.____cpython</td>
+              <td>osx_64_hdf51.14.6mpimpichpython3.15.____cp315</td>
               <td>
                 <a href="https://dev.azure.com/conda-forge/feedstock-builds/_build/latest?definitionId=8100&branchName=main">
-                  <img src="https://dev.azure.com/conda-forge/feedstock-builds/_apis/build/status/triqs-feedstock?branchName=main&jobName=osx&configuration=osx%20osx_64_hdf51.14.6mpiopenmpipython3.10.____cpython" alt="variant">
+                  <img src="https://dev.azure.com/conda-forge/feedstock-builds/_apis/build/status/triqs-feedstock?branchName=main&jobName=osx&configuration=osx%20osx_64_hdf51.14.6mpimpichpython3.15.____cp315" alt="variant">
                 </a>
               </td>
             </tr><tr>
@@ -104,10 +97,10 @@ Current build status
                 </a>
               </td>
             </tr><tr>
-              <td>osx_64_hdf52mpimpichpython3.10.____cpython</td>
+              <td>osx_64_hdf51.14.6mpiopenmpipython3.15.____cp315</td>
               <td>
                 <a href="https://dev.azure.com/conda-forge/feedstock-builds/_build/latest?definitionId=8100&branchName=main">
-                  <img src="https://dev.azure.com/conda-forge/feedstock-builds/_apis/build/status/triqs-feedstock?branchName=main&jobName=osx&configuration=osx%20osx_64_hdf52mpimpichpython3.10.____cpython" alt="variant">
+                  <img src="https://dev.azure.com/conda-forge/feedstock-builds/_apis/build/status/triqs-feedstock?branchName=main&jobName=osx&configuration=osx%20osx_64_hdf51.14.6mpiopenmpipython3.15.____cp315" alt="variant">
                 </a>
               </td>
             </tr><tr>
@@ -139,10 +132,10 @@ Current build status
                 </a>
               </td>
             </tr><tr>
-              <td>osx_64_hdf52mpiopenmpipython3.10.____cpython</td>
+              <td>osx_64_hdf52mpimpichpython3.15.____cp315</td>
               <td>
                 <a href="https://dev.azure.com/conda-forge/feedstock-builds/_build/latest?definitionId=8100&branchName=main">
-                  <img src="https://dev.azure.com/conda-forge/feedstock-builds/_apis/build/status/triqs-feedstock?branchName=main&jobName=osx&configuration=osx%20osx_64_hdf52mpiopenmpipython3.10.____cpython" alt="variant">
+                  <img src="https://dev.azure.com/conda-forge/feedstock-builds/_apis/build/status/triqs-feedstock?branchName=main&jobName=osx&configuration=osx%20osx_64_hdf52mpimpichpython3.15.____cp315" alt="variant">
                 </a>
               </td>
             </tr><tr>
@@ -174,10 +167,10 @@ Current build status
                 </a>
               </td>
             </tr><tr>
-              <td>osx_arm64_hdf51.14.6mpimpichpython3.10.____cpython</td>
+              <td>osx_64_hdf52mpiopenmpipython3.15.____cp315</td>
               <td>
                 <a href="https://dev.azure.com/conda-forge/feedstock-builds/_build/latest?definitionId=8100&branchName=main">
-                  <img src="https://dev.azure.com/conda-forge/feedstock-builds/_apis/build/status/triqs-feedstock?branchName=main&jobName=osx&configuration=osx%20osx_arm64_hdf51.14.6mpimpichpython3.10.____cpython" alt="variant">
+                  <img src="https://dev.azure.com/conda-forge/feedstock-builds/_apis/build/status/triqs-feedstock?branchName=main&jobName=osx&configuration=osx%20osx_64_hdf52mpiopenmpipython3.15.____cp315" alt="variant">
                 </a>
               </td>
             </tr><tr>
@@ -209,10 +202,10 @@ Current build status
                 </a>
               </td>
             </tr><tr>
-              <td>osx_arm64_hdf51.14.6mpiopenmpipython3.10.____cpython</td>
+              <td>osx_arm64_hdf51.14.6mpimpichpython3.15.____cp315</td>
               <td>
                 <a href="https://dev.azure.com/conda-forge/feedstock-builds/_build/latest?definitionId=8100&branchName=main">
-                  <img src="https://dev.azure.com/conda-forge/feedstock-builds/_apis/build/status/triqs-feedstock?branchName=main&jobName=osx&configuration=osx%20osx_arm64_hdf51.14.6mpiopenmpipython3.10.____cpython" alt="variant">
+                  <img src="https://dev.azure.com/conda-forge/feedstock-builds/_apis/build/status/triqs-feedstock?branchName=main&jobName=osx&configuration=osx%20osx_arm64_hdf51.14.6mpimpichpython3.15.____cp315" alt="variant">
                 </a>
               </td>
             </tr><tr>
@@ -244,10 +237,10 @@ Current build status
                 </a>
               </td>
             </tr><tr>
-              <td>osx_arm64_hdf52mpimpichpython3.10.____cpython</td>
+              <td>osx_arm64_hdf51.14.6mpiopenmpipython3.15.____cp315</td>
               <td>
                 <a href="https://dev.azure.com/conda-forge/feedstock-builds/_build/latest?definitionId=8100&branchName=main">
-                  <img src="https://dev.azure.com/conda-forge/feedstock-builds/_apis/build/status/triqs-feedstock?branchName=main&jobName=osx&configuration=osx%20osx_arm64_hdf52mpimpichpython3.10.____cpython" alt="variant">
+                  <img src="https://dev.azure.com/conda-forge/feedstock-builds/_apis/build/status/triqs-feedstock?branchName=main&jobName=osx&configuration=osx%20osx_arm64_hdf51.14.6mpiopenmpipython3.15.____cp315" alt="variant">
                 </a>
               </td>
             </tr><tr>
@@ -279,10 +272,10 @@ Current build status
                 </a>
               </td>
             </tr><tr>
-              <td>osx_arm64_hdf52mpiopenmpipython3.10.____cpython</td>
+              <td>osx_arm64_hdf52mpimpichpython3.15.____cp315</td>
               <td>
                 <a href="https://dev.azure.com/conda-forge/feedstock-builds/_build/latest?definitionId=8100&branchName=main">
-                  <img src="https://dev.azure.com/conda-forge/feedstock-builds/_apis/build/status/triqs-feedstock?branchName=main&jobName=osx&configuration=osx%20osx_arm64_hdf52mpiopenmpipython3.10.____cpython" alt="variant">
+                  <img src="https://dev.azure.com/conda-forge/feedstock-builds/_apis/build/status/triqs-feedstock?branchName=main&jobName=osx&configuration=osx%20osx_arm64_hdf52mpimpichpython3.15.____cp315" alt="variant">
                 </a>
               </td>
             </tr><tr>
@@ -311,6 +304,13 @@ Current build status
               <td>
                 <a href="https://dev.azure.com/conda-forge/feedstock-builds/_build/latest?definitionId=8100&branchName=main">
                   <img src="https://dev.azure.com/conda-forge/feedstock-builds/_apis/build/status/triqs-feedstock?branchName=main&jobName=osx&configuration=osx%20osx_arm64_hdf52mpiopenmpipython3.14.____cp314" alt="variant">
+                </a>
+              </td>
+            </tr><tr>
+              <td>osx_arm64_hdf52mpiopenmpipython3.15.____cp315</td>
+              <td>
+                <a href="https://dev.azure.com/conda-forge/feedstock-builds/_build/latest?definitionId=8100&branchName=main">
+                  <img src="https://dev.azure.com/conda-forge/feedstock-builds/_apis/build/status/triqs-feedstock?branchName=main&jobName=osx&configuration=osx%20osx_arm64_hdf52mpiopenmpipython3.15.____cp315" alt="variant">
                 </a>
               </td>
             </tr>
