@@ -11,13 +11,15 @@ source:
   sha256: 0890b07541d4aea0ade35769084b903a68e2ca9a803f85c225b82dc7454f123e
 
 build:
-  number: 1
+  number: 2
   skip: true  # [win or py<30]
   # triqs only uses Boost::headers (header-only); libboost-devel is needed in
   # host so find_package(Boost) resolves via BoostConfig.cmake under CMP0167,
   # but its run_exports pin on the compiled libboost lib is not actually needed.
   ignore_run_exports:
     - libboost
+  run_exports:
+    - {{ pin_subpackage("triqs", max_pin="x.x") }}
 
 requirements:
   build:
@@ -52,15 +54,9 @@ requirements:
     - libclang
     - zlib
   run:
-    - fftw
-    - fftw * {{ mpi_prefix }}_*
-    - gmp
-    - hdf5
-    - hdf5 * {{ mpi_prefix }}_*
     - mako
     - importlib-metadata  # [py<38]
     - mpi4py
-    - {{ mpi }}
     - python
     - scipy
     - matplotlib-base
@@ -70,6 +66,12 @@ requirements:
 test:
   imports:
     - triqs
+  commands:
+    - test -f $PREFIX/etc/conda/activate.d/triqs_activate.sh
+    - test -f $PREFIX/etc/conda/deactivate.d/triqs_deactivate.sh
+    - test "$TRIQS_ROOT" = "$PREFIX"
+    - test "$(. $PREFIX/share/triqs/triqsvars.sh && echo $TRIQS_ROOT)" = "$PREFIX"
+    - ( . $PREFIX/etc/conda/deactivate.d/triqs_deactivate.sh && test -z "${TRIQS_ROOT+x}" )
 
 about:
   home: https://triqs.github.io

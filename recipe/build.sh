@@ -8,7 +8,6 @@ cmake ${CMAKE_ARGS} \
     -DBuild_Deps=IfNotFound \
     -DPython_ROOT_DIR=$PREFIX \
     -DLIBCLANG_LOCATION=$PREFIX/lib \
-    -DCMAKE_INSTALL_PREFIX=$PREFIX \
     -DBLAS_LIBRARIES=$PREFIX/lib/libblas${SHLIB_EXT} \
     "-DLAPACK_LIBRARIES=$PREFIX/lib/liblapack${SHLIB_EXT};$PREFIX/lib/libblas${SHLIB_EXT}" \
     .. || cat CMakeFiles/CMakeError.log
@@ -28,4 +27,10 @@ do
   [[ -f "$PREFIX/$file" ]] || continue
   sed "s|$BUILD_PREFIX/venv|$PREFIX|g" $PREFIX/$file > tmp_file
   sed "s|$BUILD_PREFIX|$PREFIX|g" tmp_file > $PREFIX/$file
+done
+
+echo "export TRIQS_ROOT=\"$PREFIX\"" > $PREFIX/share/triqs/triqsvars.sh
+for change in activate deactivate; do
+  mkdir -p $PREFIX/etc/conda/${change}.d
+  cp $RECIPE_DIR/${change}.sh $PREFIX/etc/conda/${change}.d/${PKG_NAME}_${change}.sh
 done
